@@ -687,7 +687,7 @@ $if (capability.HOSTED) {
         val res_parse: res[Table, TomlError] = parse(?a, teardown_doc());
         if (sel res_parse.err) { ret 2; }
         var t: Table = res_parse.ok;
-        if (c.live == 0) { ret 3; } # the parse must actually have allocated
+        if (c.live == 0) { ret 3; }  # the parse must actually have allocated
 
         dnit(?a, ?t);
         if (c.live != 0)                                    { ret 4; }
