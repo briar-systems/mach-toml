@@ -28,10 +28,10 @@ pub val TYPE_LOCAL_TIME:      u8 = 9;
 # dotted keys extend only what dotted keys made or entered, and nothing extends
 # a literal. a later section's dotted keys never reach an earlier section's: the
 # path from below its own table to them passes through a table a header defined
-pub val ORIGIN_IMPLICIT: u8 = 0; # named only as a header's inner segment, or not parsed
-pub val ORIGIN_DEFINED:  u8 = 1; # defined by a header, or appended by [[header]]
-pub val ORIGIN_DOTTED:   u8 = 2; # made or entered by dotted keys
-pub val ORIGIN_LITERAL:  u8 = 3; # written as a value: an inline table or an array
+pub val ORIGIN_IMPLICIT: u8 = 0;  # named only as a header's inner segment, or not parsed
+pub val ORIGIN_DEFINED:  u8 = 1;  # defined by a header, or appended by [[header]]
+pub val ORIGIN_DOTTED:   u8 = 2;  # made or entered by dotted keys
+pub val ORIGIN_LITERAL:  u8 = 3;  # written as a value: an inline table or an array
 
 # a byte range of the document handed to `parse`
 # ---
